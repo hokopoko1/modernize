@@ -16,15 +16,15 @@ Wagtail 공식 예제 빵집 사이트(64a1021, 2022-04-11)다. 앱 코드는 �
 | 가상환경 | 무엇 | 쓰는 때 |
 |---|---|---|
 | `.venv` | 원본: Python 3.10.22 · Wagtail 2.16.3 · Django 4.0.10 | 올리기 전. 기대값은 여기서만 나온다 |
-| `.venv312` | 목표 판(4부에서 만든다) | 올리는 동안과 올린 뒤 |
+| `.venv312` | 목표 판: Python 3.12.16 · Wagtail 8.1.1 · Django 6.1.4 | 올리는 동안과 올린 뒤. 지금 앱 코드는 이 판에서만 돈다 |
 
 | 하는 일 | 명령 |
 |---|---|
-| 서버 | `.\.venv\Scripts\python.exe manage.py runserver 8040` |
-| 테스트 | `.\.venv\Scripts\python.exe manage.py test` |
-| 경고까지 보며 테스트 | `.\.venv\Scripts\python.exe -Wa manage.py test` |
-| Django 점검 | `.\.venv\Scripts\python.exe manage.py check` |
-| 빠진 마이그레이션 | `.\.venv\Scripts\python.exe manage.py makemigrations --check --dry-run` |
+| 서버 | `.\.venv312\Scripts\python.exe manage.py runserver 8040` |
+| 테스트 | `.\.venv312\Scripts\python.exe manage.py test` |
+| 경고까지 보며 테스트 | `.\.venv312\Scripts\python.exe -Wa manage.py test` |
+| Django 점검 | `.\.venv312\Scripts\python.exe manage.py check` |
+| 빠진 마이그레이션 | `.\.venv312\Scripts\python.exe manage.py makemigrations --check --dry-run` |
 | 설치된 판(`.venv`) | `py -3.12 ..\setup\kituv.py pip list -p .venv` |
 | 설치된 판(`.venv312`) | `.\.venv312\Scripts\python.exe -m pip show wagtail django` |
 

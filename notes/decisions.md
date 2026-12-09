@@ -54,3 +54,13 @@
 - 구글 지도 그림(B9). 테스트는 좌표와 지도 스크립트가 화면에 있는지까지만 본다.
 - 그림의 화질. 테스트는 그림의 수와 제목만 본다.
 - 테스트 DB에는 예제 데이터에서 관리 화면의 권한과 검색어 집계를 빼고 넣는다(`tests/support.py`의 `SKIP_MODELS`). 판마다 표의 꼴이 달라서다.
+
+## 올리는 중에 사람이 정한 것 (2026-12-09)
+
+| # | 정할 것 | 정한 것 | 까닭 |
+|---|---|---|---|
+| 7 | `bread` 검색에서 빵 Bagel(39번)이 빠진다(A7 · B19) | **기대값을 새 판의 결과로 바꾼다.** `tests/expected/a7_search.json`에서 Bagel 두 줄, `tests/expected/b19_api_filters.json`의 `search_bread`에서 39를 뺐다 | Bagel에는 `bread`라는 말이 없다. 원본에서는 그림 39번 「Rye Bread」의 색인이 같은 번호의 페이지로 새어 나왔다. 원본의 버그가 새 판에서 고쳐진 것이라 재현하지 않는다 |
+| 8 | 실제 DB의 옛 권한 4개(`…_pagerevision`, 145~148번) | 지우지 않고 `migrate`를 한 번 더 실행한다 | 첫 실행은 `4 permission rename conflict(s) detected`로 끝나고, 둘째 실행은 `No migrations to apply`다. 관리 화면의 권한이라 유저 화면과 관계없다 |
+
+- 기준점(`baseline-tests`) 뒤에 `tests/`에서 바뀐 것은 위 두 파일의 6줄뿐이다(`git diff baseline-tests --stat -- tests`). 완료 기준의 「tests 변경 없음」은 이 두 파일을 빼고 본다.
+- 기대값을 고치는 동안만 `.claude/settings.json`의 `Edit(/tests/**)`를 「물음」으로 옮겼고, 고친 뒤 「막음」으로 되돌렸다.
