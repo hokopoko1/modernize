@@ -3,7 +3,6 @@
   "permissions": {
     "allow": [
       "Edit(/notes/**)",
-
       "Bash(git status*)",
       "PowerShell(git status*)",
       "Bash(git diff*)",
@@ -22,13 +21,7 @@
       "Edit(/harness/**)",
       "Edit(/requirements/**)",
       "Edit(/requirements.txt)",
-      "Edit(/tests/**)",
       "Edit(/bakerydemo/base/fixtures/**)",
-
-      "Bash(*tests/expected*)",
-      "PowerShell(*tests/expected*)",
-      "PowerShell(*tests\\expected*)",
-
       "Bash(git commit*)",
       "PowerShell(git commit*)",
       "Bash(git tag *)",
@@ -41,9 +34,12 @@
       "PowerShell(git checkout*)"
     ],
     "deny": [
+      "Edit(/tests/**)",
+      "Bash(*tests/expected*)",
+      "PowerShell(*tests/expected*)",
+      "PowerShell(*tests\\expected*)",
       "Edit(/.venv/**)",
       "Edit(/notes/request.md)",
-
       "Bash(git reset --hard*)",
       "PowerShell(git reset --hard*)",
       "Bash(git clean*)",

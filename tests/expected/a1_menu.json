@@ -1,0 +1,59 @@
+{
+  "home_heading": "Welcome to the Wagtail Bakery!",
+  "logo_link": [
+    "The Wagtail Bakery",
+    "/"
+  ],
+  "menu": [
+    [
+      "Breads",
+      "/breads/"
+    ],
+    [
+      "Locations",
+      "/locations/"
+    ],
+    [
+      "Blog",
+      "/blog/"
+    ],
+    [
+      "Gallery",
+      "/gallery/"
+    ],
+    [
+      "Contact Us",
+      "/contact-us/"
+    ],
+    [
+      "About",
+      "/about/"
+    ]
+  ],
+  "menu_statuses": [
+    [
+      "/breads/",
+      200
+    ],
+    [
+      "/locations/",
+      200
+    ],
+    [
+      "/blog/",
+      200
+    ],
+    [
+      "/gallery/",
+      200
+    ],
+    [
+      "/contact-us/",
+      200
+    ],
+    [
+      "/about/",
+      200
+    ]
+  ]
+}

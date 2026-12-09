@@ -1,0 +1,16 @@
+{
+  "home_icon": [
+    "fa",
+    "fa-home"
+  ],
+  "items": [
+    "Home",
+    "Blog",
+    "The Great Icelandic Baking Show"
+  ],
+  "links": [
+    "/",
+    "/blog/"
+  ],
+  "on_home_page": []
+}

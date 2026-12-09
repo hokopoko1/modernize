@@ -1,0 +1,50 @@
+{
+  "child_of_blog": [
+    62,
+    68,
+    72,
+    73,
+    74,
+    77
+  ],
+  "limit_too_high": {
+    "message": "limit cannot be higher than 20"
+  },
+  "search_bread": [
+    39,
+    57,
+    68,
+    72,
+    73,
+    74
+  ],
+  "type_blog": [
+    62,
+    68,
+    72,
+    73,
+    74,
+    77
+  ],
+  "type_bread": [
+    34,
+    35,
+    36,
+    37,
+    39,
+    40,
+    42,
+    49,
+    53,
+    57,
+    59
+  ],
+  "type_location": [
+    64,
+    65,
+    66,
+    67,
+    78,
+    79
+  ]
+}

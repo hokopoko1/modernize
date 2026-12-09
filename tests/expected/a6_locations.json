@@ -1,0 +1,140 @@
+{
+  "hours": {
+    "/locations/akranes/": [
+      "MON : 9 a.m. - 6 p.m.",
+      "TUES : 9 a.m. - 8 p.m.",
+      "WED : 6 a.m. - 6 p.m.",
+      "THUR : 9 a.m. - 10 p.m.",
+      "FRI : 9 a.m. - 6 p.m.",
+      "SAT : 9 a.m. - 1 p.m.",
+      "SUN : Closed"
+    ],
+    "/locations/hofn/": [
+      "MON : 9 a.m. - 6 p.m.",
+      "TUES : 9 a.m. - 8 p.m.",
+      "WED : 6 a.m. - 6 p.m.",
+      "THUR : 9 a.m. - 10 p.m.",
+      "FRI : 9 a.m. - 6 p.m.",
+      "SAT : 9 a.m. - 1 p.m.",
+      "SUN : Closed"
+    ],
+    "/locations/london/": [
+      "MON : 6 a.m. - 8 p.m.",
+      "TUES : 5 a.m. - 9 p.m.",
+      "WED : 8 a.m. - 6 p.m.",
+      "THUR : 7 a.m. - 7 p.m.",
+      "FRI : Closed",
+      "SAT : 7 a.m. - 7 p.m.",
+      "SUN : 9 a.m. - noon"
+    ],
+    "/locations/new-york/": [
+      "MON : 8 a.m. - 6 p.m.",
+      "TUES : 8 a.m. - 8 p.m.",
+      "WED : 8 a.m. - 8 p.m.",
+      "THUR : 8 a.m. - 5 p.m.",
+      "FRI : 8 a.m. - 5 p.m.",
+      "SAT : Closed",
+      "SUN : Closed"
+    ],
+    "/locations/reykjavik/": [
+      "MON : 9 a.m. - 6 p.m.",
+      "TUES : 9 a.m. - 8 p.m.",
+      "WED : 6 a.m. - 6 p.m.",
+      "THUR : 9 a.m. - 10 p.m.",
+      "FRI : 9 a.m. - 6 p.m.",
+      "SAT : 9 a.m. - 1 p.m.",
+      "SUN : Closed"
+    ],
+    "/locations/wellington/": [
+      "MON : 8 a.m. - 6 p.m.",
+      "TUES : Closed",
+      "WED : 9 a.m. - 6 p.m.",
+      "THUR : 9 a.m. - 6 p.m.",
+      "FRI : 9 a.m. - 6 p.m.",
+      "SAT : 7 a.m. - 1 p.m.",
+      "SUN : Closed"
+    ]
+  },
+  "status": {
+    "fri 12:00": {
+      "/locations/akranes/": "This location is currently open",
+      "/locations/hofn/": "This location is currently open",
+      "/locations/london/": "Sorry, this location is currently closed",
+      "/locations/new-york/": "This location is currently open",
+      "/locations/reykjavik/": "This location is currently open",
+      "/locations/wellington/": "This location is currently open"
+    },
+    "mon 08:59": {
+      "/locations/akranes/": "Sorry, this location is currently closed",
+      "/locations/hofn/": "Sorry, this location is currently closed",
+      "/locations/london/": "This location is currently open",
+      "/locations/new-york/": "This location is currently open",
+      "/locations/reykjavik/": "Sorry, this location is currently closed",
+      "/locations/wellington/": "This location is currently open"
+    },
+    "mon 09:00": {
+      "/locations/akranes/": "This location is currently open",
+      "/locations/hofn/": "This location is currently open",
+      "/locations/london/": "This location is currently open",
+      "/locations/new-york/": "This location is currently open",
+      "/locations/reykjavik/": "This location is currently open",
+      "/locations/wellington/": "This location is currently open"
+    },
+    "mon 18:00": {
+      "/locations/akranes/": "This location is currently open",
+      "/locations/hofn/": "This location is currently open",
+      "/locations/london/": "This location is currently open",
+      "/locations/new-york/": "This location is currently open",
+      "/locations/reykjavik/": "This location is currently open",
+      "/locations/wellington/": "This location is currently open"
+    },
+    "mon 18:01": {
+      "/locations/akranes/": "Sorry, this location is currently closed",
+      "/locations/hofn/": "Sorry, this location is currently closed",
+      "/locations/london/": "This location is currently open",
+      "/locations/new-york/": "Sorry, this location is currently closed",
+      "/locations/reykjavik/": "Sorry, this location is currently closed",
+      "/locations/wellington/": "Sorry, this location is currently closed"
+    },
+    "sat 12:00": {
+      "/locations/akranes/": "This location is currently open",
+      "/locations/hofn/": "This location is currently open",
+      "/locations/london/": "This location is currently open",
+      "/locations/new-york/": "Sorry, this location is currently closed",
+      "/locations/reykjavik/": "This location is currently open",
+      "/locations/wellington/": "This location is currently open"
+    },
+    "sun 12:00": {
+      "/locations/akranes/": "Sorry, this location is currently closed",
+      "/locations/hofn/": "Sorry, this location is currently closed",
+      "/locations/london/": "This location is currently open",
+      "/locations/new-york/": "Sorry, this location is currently closed",
+      "/locations/reykjavik/": "Sorry, this location is currently closed",
+      "/locations/wellington/": "Sorry, this location is currently closed"
+    },
+    "thu 12:00": {
+      "/locations/akranes/": "Sorry, this location is currently closed",
+      "/locations/hofn/": "Sorry, this location is currently closed",
+      "/locations/london/": "Sorry, this location is currently closed",
+      "/locations/new-york/": "Sorry, this location is currently closed",
+      "/locations/reykjavik/": "Sorry, this location is currently closed",
+      "/locations/wellington/": "Sorry, this location is currently closed"
+    },
+    "tue 12:00": {
+      "/locations/akranes/": "Sorry, this location is currently closed",
+      "/locations/hofn/": "Sorry, this location is currently closed",
+      "/locations/london/": "Sorry, this location is currently closed",
+      "/locations/new-york/": "Sorry, this location is currently closed",
+      "/locations/reykjavik/": "Sorry, this location is currently closed",
+      "/locations/wellington/": "Sorry, this location is currently closed"
+    },
+    "wed 12:00": {
+      "/locations/akranes/": "This location is currently open",
+      "/locations/hofn/": "This location is currently open",
+      "/locations/london/": "This location is currently open",
+      "/locations/new-york/": "This location is currently open",
+      "/locations/reykjavik/": "This location is currently open",
+      "/locations/wellington/": "This location is currently open"
+    }
+  }
+}

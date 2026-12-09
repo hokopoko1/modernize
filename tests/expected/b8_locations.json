@@ -1,0 +1,62 @@
+{
+  "addresses": [
+    "Skagabraut 43, 300 Akranes, Iceland",
+    "Hof 2, Lækjarhús, 785 Öræfi, Iceland",
+    "Hafnarbraut, 780 Höfn í Hornafirði, Iceland",
+    "Laugavegur 36, 101 Reykjavík, Iceland",
+    "Eyravegur, 800 Selfoss, Iceland",
+    "Klettsvegi 1, 870 Vík, Iceland"
+  ],
+  "locations": [
+    [
+      "Akranes",
+      "/locations/akranes/"
+    ],
+    [
+      "Hof",
+      "/locations/new-york/"
+    ],
+    [
+      "Höfn",
+      "/locations/hofn/"
+    ],
+    [
+      "Reykjavik",
+      "/locations/reykjavik/"
+    ],
+    [
+      "Selfoss",
+      "/locations/wellington/"
+    ],
+    [
+      "Vik",
+      "/locations/london/"
+    ]
+  ],
+  "map_links": [
+    [
+      "Map",
+      "https://google.com/maps/?q=64.3214253,-22.0674947"
+    ],
+    [
+      "Map",
+      "https://google.com/maps/?q=63.9095213,-16.7093877"
+    ],
+    [
+      "Map",
+      "https://google.com/maps/?q=64.2518583,-15.2037097"
+    ],
+    [
+      "Map",
+      "https://google.com/maps/?q=64.144018, -21.950953"
+    ],
+    [
+      "Map",
+      "https://google.com/maps/?q=63.9375899, -21.0419085"
+    ],
+    [
+      "Map",
+      "https://google.com/maps/?q=63.419061,-19.0064982"
+    ]
+  ]
+}

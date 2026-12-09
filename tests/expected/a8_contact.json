@@ -1,0 +1,22 @@
+{
+  "fields": [
+    "subject",
+    "your_name",
+    "your_email",
+    "purpose",
+    "body"
+  ],
+  "labels": [
+    "Subject",
+    "Your Name",
+    "Your Email",
+    "Purpose",
+    "Body"
+  ],
+  "purpose_choices": [
+    "Comment",
+    "Question",
+    "Feedback"
+  ],
+  "thanks_screen": "Contact Us Thanks! We've received your message and will get back to you shortly."
+}

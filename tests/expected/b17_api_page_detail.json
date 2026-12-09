@@ -1,0 +1,244 @@
+{
+  "/home/": {
+    "id": 60,
+    "meta": {
+      "alias_of": null,
+      "detail_url": "http://127.0.0.1:8000/api/v2/pages/60/",
+      "first_published_at": "2019-02-10T16:24:31.388000Z",
+      "html_url": "http://127.0.0.1:8000/",
+      "locale": "en",
+      "parent": null,
+      "search_description": "",
+      "seo_title": "Home",
+      "show_in_menus": false,
+      "slug": "home",
+      "type": "base.HomePage"
+    },
+    "title": "Welcome to the Wagtail Bakery!"
+  },
+  "/home/about/": {
+    "id": 76,
+    "meta": {
+      "alias_of": null,
+      "detail_url": "http://127.0.0.1:8000/api/v2/pages/76/",
+      "first_published_at": "2019-03-17T07:03:16.637000Z",
+      "html_url": "http://127.0.0.1:8000/about/",
+      "locale": "en",
+      "parent": {
+        "id": 60,
+        "meta": {
+          "detail_url": "http://127.0.0.1:8000/api/v2/pages/60/",
+          "html_url": "http://127.0.0.1:8000/",
+          "type": "base.HomePage"
+        },
+        "title": "Welcome to the Wagtail Bakery!"
+      },
+      "search_description": "",
+      "seo_title": "",
+      "show_in_menus": true,
+      "slug": "about",
+      "type": "base.StandardPage"
+    },
+    "title": "About"
+  },
+  "/home/blog/": {
+    "id": 61,
+    "meta": {
+      "alias_of": null,
+      "detail_url": "http://127.0.0.1:8000/api/v2/pages/61/",
+      "first_published_at": "2019-02-10T16:25:47.179000Z",
+      "html_url": "http://127.0.0.1:8000/blog/",
+      "locale": "en",
+      "parent": {
+        "id": 60,
+        "meta": {
+          "detail_url": "http://127.0.0.1:8000/api/v2/pages/60/",
+          "html_url": "http://127.0.0.1:8000/",
+          "type": "base.HomePage"
+        },
+        "title": "Welcome to the Wagtail Bakery!"
+      },
+      "search_description": "",
+      "seo_title": "Wagtail Bakeries Blog",
+      "show_in_menus": true,
+      "slug": "blog",
+      "type": "blog.BlogIndexPage"
+    },
+    "title": "Blog"
+  },
+  "/home/blog/icelandic-baking/": {
+    "id": 72,
+    "meta": {
+      "alias_of": null,
+      "detail_url": "http://127.0.0.1:8000/api/v2/pages/72/",
+      "first_published_at": "2019-02-21T08:07:11.832000Z",
+      "html_url": "http://127.0.0.1:8000/blog/icelandic-baking/",
+      "locale": "en",
+      "parent": {
+        "id": 61,
+        "meta": {
+          "detail_url": "http://127.0.0.1:8000/api/v2/pages/61/",
+          "html_url": "http://127.0.0.1:8000/blog/",
+          "type": "blog.BlogIndexPage"
+        },
+        "title": "Blog"
+      },
+      "search_description": "",
+      "seo_title": "",
+      "show_in_menus": false,
+      "slug": "icelandic-baking",
+      "type": "blog.BlogPage"
+    },
+    "title": "The Great Icelandic Baking Show"
+  },
+  "/home/breads/": {
+    "id": 3,
+    "meta": {
+      "alias_of": null,
+      "detail_url": "http://127.0.0.1:8000/api/v2/pages/3/",
+      "first_published_at": "2019-02-10T11:34:11.560000Z",
+      "html_url": "http://127.0.0.1:8000/breads/",
+      "locale": "en",
+      "parent": {
+        "id": 60,
+        "meta": {
+          "detail_url": "http://127.0.0.1:8000/api/v2/pages/60/",
+          "html_url": "http://127.0.0.1:8000/",
+          "type": "base.HomePage"
+        },
+        "title": "Welcome to the Wagtail Bakery!"
+      },
+      "search_description": "",
+      "seo_title": "",
+      "show_in_menus": true,
+      "slug": "breads",
+      "type": "breads.BreadsIndexPage"
+    },
+    "title": "Breads"
+  },
+  "/home/breads/bolani/": {
+    "id": 59,
+    "meta": {
+      "alias_of": null,
+      "detail_url": "http://127.0.0.1:8000/api/v2/pages/59/",
+      "first_published_at": "2019-02-10T13:00:23.169000Z",
+      "html_url": "http://127.0.0.1:8000/breads/bolani/",
+      "locale": "en",
+      "parent": {
+        "id": 3,
+        "meta": {
+          "detail_url": "http://127.0.0.1:8000/api/v2/pages/3/",
+          "html_url": "http://127.0.0.1:8000/breads/",
+          "type": "breads.BreadsIndexPage"
+        },
+        "title": "Breads"
+      },
+      "search_description": "",
+      "seo_title": "",
+      "show_in_menus": false,
+      "slug": "bolani",
+      "type": "breads.BreadPage"
+    },
+    "title": "Bolani"
+  },
+  "/home/contact-us/": {
+    "id": 69,
+    "meta": {
+      "alias_of": null,
+      "detail_url": "http://127.0.0.1:8000/api/v2/pages/69/",
+      "first_published_at": "2019-02-15T16:55:56.085000Z",
+      "html_url": "http://127.0.0.1:8000/contact-us/",
+      "locale": "en",
+      "parent": {
+        "id": 60,
+        "meta": {
+          "detail_url": "http://127.0.0.1:8000/api/v2/pages/60/",
+          "html_url": "http://127.0.0.1:8000/",
+          "type": "base.HomePage"
+        },
+        "title": "Welcome to the Wagtail Bakery!"
+      },
+      "search_description": "",
+      "seo_title": "",
+      "show_in_menus": true,
+      "slug": "contact-us",
+      "type": "base.FormPage"
+    },
+    "title": "Contact Us"
+  },
+  "/home/gallery/": {
+    "id": 70,
+    "meta": {
+      "alias_of": null,
+      "detail_url": "http://127.0.0.1:8000/api/v2/pages/70/",
+      "first_published_at": "2019-02-17T07:51:47.230000Z",
+      "html_url": "http://127.0.0.1:8000/gallery/",
+      "locale": "en",
+      "parent": {
+        "id": 60,
+        "meta": {
+          "detail_url": "http://127.0.0.1:8000/api/v2/pages/60/",
+          "html_url": "http://127.0.0.1:8000/",
+          "type": "base.HomePage"
+        },
+        "title": "Welcome to the Wagtail Bakery!"
+      },
+      "search_description": "",
+      "seo_title": "",
+      "show_in_menus": true,
+      "slug": "gallery",
+      "type": "base.GalleryPage"
+    },
+    "title": "Gallery"
+  },
+  "/home/locations/": {
+    "id": 63,
+    "meta": {
+      "alias_of": null,
+      "detail_url": "http://127.0.0.1:8000/api/v2/pages/63/",
+      "first_published_at": "2019-02-10T16:39:04.527000Z",
+      "html_url": "http://127.0.0.1:8000/locations/",
+      "locale": "en",
+      "parent": {
+        "id": 60,
+        "meta": {
+          "detail_url": "http://127.0.0.1:8000/api/v2/pages/60/",
+          "html_url": "http://127.0.0.1:8000/",
+          "type": "base.HomePage"
+        },
+        "title": "Welcome to the Wagtail Bakery!"
+      },
+      "search_description": "",
+      "seo_title": "",
+      "show_in_menus": true,
+      "slug": "locations",
+      "type": "locations.LocationsIndexPage"
+    },
+    "title": "Locations"
+  },
+  "/home/locations/reykjavik/": {
+    "id": 65,
+    "meta": {
+      "alias_of": null,
+      "detail_url": "http://127.0.0.1:8000/api/v2/pages/65/",
+      "first_published_at": "2019-02-11T23:10:22.386000Z",
+      "html_url": "http://127.0.0.1:8000/locations/reykjavik/",
+      "locale": "en",
+      "parent": {
+        "id": 63,
+        "meta": {
+          "detail_url": "http://127.0.0.1:8000/api/v2/pages/63/",
+          "html_url": "http://127.0.0.1:8000/locations/",
+          "type": "locations.LocationsIndexPage"
+        },
+        "title": "Locations"
+      },
+      "search_description": "",
+      "seo_title": "",
+      "show_in_menus": false,
+      "slug": "reykjavik",
+      "type": "locations.LocationPage"
+    },
+    "title": "Reykjavik"
+  }
+}

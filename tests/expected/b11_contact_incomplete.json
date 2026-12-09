@@ -1,0 +1,12 @@
+{
+  "fields": [
+    "subject",
+    "your_name",
+    "your_email",
+    "purpose",
+    "body"
+  ],
+  "form_shown_again": true,
+  "new_submissions": 0,
+  "thanks_shown": false
+}
